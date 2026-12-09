@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/UDitSingh-679/Java/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/UDitSingh-679/Java/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/UDitSingh-679/Java/tree/master/0054-spiral-matrix) |
+| [0066-plus-one](https://github.com/UDitSingh-679/Java/tree/master/0066-plus-one) |
 | [0068-text-justification](https://github.com/UDitSingh-679/Java/tree/master/0068-text-justification) |
 | [0073-set-matrix-zeroes](https://github.com/UDitSingh-679/Java/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/UDitSingh-679/Java/tree/master/0075-sort-colors) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/UDitSingh-679/Java/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/UDitSingh-679/Java/tree/master/0048-rotate-image) |
+| [0066-plus-one](https://github.com/UDitSingh-679/Java/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/UDitSingh-679/Java/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/UDitSingh-679/Java/tree/master/0268-missing-number) |
 ## Binary Search
